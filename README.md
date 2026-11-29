@@ -16,17 +16,19 @@ Phone Deck is a beta Android companion app and Windows control deck. Connect ove
 The repository includes the ready-to-run `PhoneDeck.exe` and the Python source used to build it.
 
 - Double-click `PhoneDeck.exe` to launch the app.
-- To run from source, install Python and the dependencies listed in `build_exe.bat`, then double-click `Baslat.bat`.
+- To run from source, install Python and the dependencies listed in `build_exe.bat`, then double-click `Baslat.vbs`.
 - To rebuild the executable, run `build_exe.bat`.
 
 ## Project files
 
 - `server.py` — Windows server and control interface
 - `PhoneDeck.exe` — packaged Windows application
-- `Baslat.bat` — starts the Python version without a console window
+- `Phone Deck.apk` — beta Android installer
+- `Baslat.vbs` — starts the Python version without a console window
 - `build_exe.bat` and `PhoneDeck.spec` — PyInstaller build setup
 - `TelefonDeck.ico` — application icon
 - `MainActivity.kt` — Android connection app source (incomplete project)
 
 ## License
 - MIT licence
+

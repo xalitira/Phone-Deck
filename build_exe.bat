@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-python -m pip install flask winsdk pyautogui pywebview pystray pillow pyinstaller
+python -m pip install flask winsdk pyautogui pywebview pystray pillow psutil pyinstaller
 python -m PyInstaller --onefile --noconsole --collect-all webview --icon TelefonDeck.ico --add-data "TelefonDeck.ico;." --name PhoneDeck server.py
 echo.
 if exist "dist\PhoneDeck.exe" (
